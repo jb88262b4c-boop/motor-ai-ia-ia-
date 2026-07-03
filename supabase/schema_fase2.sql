@@ -1,0 +1,3 @@
+-- Ya aplicado en tu proyecto de Supabase durante esta sesión.
+-- Se deja aquí como referencia / para replicar en otro entorno.
+-- Ver migración "expandir_procesos_crm_planes" aplicada vía el asistente.
